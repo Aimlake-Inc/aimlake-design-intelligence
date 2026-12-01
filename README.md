@@ -30,7 +30,7 @@ Aimlake Design Intelligence is an open-source design and frontend engineering sy
 
 ### Marketplace (recommended)
 
-1. Open **Customize** in the Cursor sidebar and search for **Aimlake Design Intelligence**, or use the marketplace when the listing is published.
+1. Open **Customize** in the Cursor sidebar and search for **Aimlake Design Intelligence** (marketplace listing pending Cursor review; install from GitHub or local plugin path until live).
 2. Install at user or project scope.
 3. Enable rules **Design Intelligence (core)** and optionally **Anti-generic UI**.
 
