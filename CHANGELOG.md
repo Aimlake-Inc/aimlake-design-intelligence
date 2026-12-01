@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `examples/landing-saas`, `examples/dashboard-ops`, and `examples/motion-css` reference demos
+- Shared `examples/shared/tokens.css` and `npm run examples` preview script
+
+### Changed
+
+- GitHub repository renamed to `Aimlake-Inc/aimlake-design-intelligence`
+
 ## [1.0.0] - TBD
 
 Initial public release (pending validation and GitHub publish).

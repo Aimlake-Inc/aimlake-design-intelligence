@@ -7,10 +7,11 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "test": "node tests/skill-count.mjs"
+    "test": "node tests/skill-count.mjs",
+    "examples": "npx --yes serve examples -p 4173"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Aimlake-Inc/design-intelligence.git"
+    "url": "https://github.com/Aimlake-Inc/aimlake-design-intelligence.git"
   }
 }

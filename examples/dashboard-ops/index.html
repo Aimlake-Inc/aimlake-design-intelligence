@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dispatch console — Operations</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" aria-label="Application">
+      <div class="sidebar__brand">Dispatch</div>
+      <nav class="sidebar__nav">
+        <a href="#" aria-current="page">Shipments</a>
+        <a href="#">Fleet</a>
+        <a href="#">Exceptions</a>
+        <a href="#">Reports</a>
+      </nav>
+    </aside>
+
+    <div class="shell">
+      <header class="topbar">
+        <h1>Active shipments</h1>
+        <p class="topbar__meta">Updated <time id="updated">—</time></p>
+      </header>
+
+      <section class="kpis" aria-label="Key metrics">
+        <article class="kpi">
+          <h2>In transit</h2>
+          <p class="kpi__value"><span class="tabular">128</span></p>
+        </article>
+        <article class="kpi">
+          <h2>Delayed</h2>
+          <p class="kpi__value kpi__value--warn"><span class="tabular">7</span></p>
+        </article>
+        <article class="kpi">
+          <h2>On-time rate</h2>
+          <p class="kpi__value"><span class="tabular">96.2</span>%</p>
+        </article>
+        <article class="kpi">
+          <h2>SLA risk</h2>
+          <p class="kpi__value kpi__value--danger"><span class="tabular">3</span></p>
+        </article>
+      </section>
+
+      <div class="workspace">
+        <section class="filters" aria-labelledby="filters-title">
+          <h2 id="filters-title">Filters</h2>
+          <label class="field">
+            <span>Status</span>
+            <select id="filter-status">
+              <option value="all">All</option>
+              <option value="in-transit">In transit</option>
+              <option value="delayed">Delayed</option>
+              <option value="delivered">Delivered</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Search ID</span>
+            <input id="filter-search" type="search" placeholder="SHP-…" autocomplete="off" />
+          </label>
+          <button type="button" class="button button--ghost" id="filter-reset">Reset</button>
+        </section>
+
+        <section class="table-panel" aria-labelledby="table-title">
+          <h2 id="table-title" class="visually-hidden">Shipment list</h2>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Shipments table, scrollable">
+            <table class="data-table" id="shipments-table">
+              <thead>
+                <tr>
+                  <th scope="col">ID</th>
+                  <th scope="col">Route</th>
+                  <th scope="col">Carrier</th>
+                  <th scope="col" class="num">ETA</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody id="shipments-body"></tbody>
+            </table>
+          </div>
+          <p class="table-footer" id="table-count" aria-live="polite"></p>
+        </section>
+      </div>
+    </div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

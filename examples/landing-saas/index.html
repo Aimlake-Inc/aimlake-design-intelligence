@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northline API — Payments infrastructure for builders</title>
+    <meta
+      name="description"
+      content="REST API for domestic and international transfers with webhooks, idempotency, and sandbox parity."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="#">Northline</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#product">Product</a>
+          <a href="#proof">Customers</a>
+          <a href="#docs">Docs</a>
+        </nav>
+        <a class="button button--primary" href="#signup">Get API keys</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow">Payments API · SOC 2 Type II</p>
+          <h1 id="hero-title">Ship money movement without owning the ledger.</h1>
+          <p class="lede">
+            Northline handles accounts, compliance checks, and settlement. You call one REST
+            surface with idempotent creates and signed webhooks.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary button--lg" href="#signup">Get API keys</a>
+            <a class="button button--ghost button--lg" href="#docs">Read the docs</a>
+          </div>
+          <dl class="hero__stats" aria-label="Platform metrics">
+            <div>
+              <dt>Median API latency</dt>
+              <dd><span class="tabular">48</span> ms</dd>
+            </div>
+            <div>
+              <dt>Sandbox parity</dt>
+              <dd>100%</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="hero__code" aria-labelledby="code-caption">
+          <figcaption id="code-caption" class="visually-hidden">Example transfer create request</figcaption>
+          <pre><code>POST /v1/transfers
+Authorization: Bearer sk_live_••••
+
+{
+  "amount": 42000,
+  "currency": "USD",
+  "destination": "acct_8f2…",
+  "idempotency_key": "ord_9912"
+}</code></pre>
+        </figure>
+      </section>
+
+      <section id="product" class="section product" aria-labelledby="product-title">
+        <h2 id="product-title">Built for production paths</h2>
+        <ul class="product-list">
+          <li>
+            <h3>Idempotent writes</h3>
+            <p>Safe retries on POST; duplicate keys return the original resource.</p>
+          </li>
+          <li>
+            <h3>Signed webhooks</h3>
+            <p>HMAC verification helpers and replay windows documented per event type.</p>
+          </li>
+          <li>
+            <h3>Entitlements in sandbox</h3>
+            <p>Same limits and error codes as live — no surprise behavior at go-live.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="proof" class="section proof" aria-labelledby="proof-title">
+        <h2 id="proof-title">Teams on Northline</h2>
+        <p class="proof__lead">Used for treasury, payouts, and marketplace settlement.</p>
+        <ul class="logo-strip" aria-label="Customer logos">
+          <li>Harbor Ledger</li>
+          <li>Mesa Freight</li>
+          <li>Studio Kova</li>
+          <li>Plainform</li>
+        </ul>
+        <blockquote class="quote">
+          <p>
+            “We replaced three internal services with Northline and cut payout incidents to zero in
+            six months.”
+          </p>
+          <footer>— Priya N., VP Engineering, Mesa Freight</footer>
+        </blockquote>
+        <a class="button button--primary" href="#signup">Get API keys</a>
+      </section>
+
+      <section id="docs" class="section docs" aria-labelledby="docs-title">
+        <h2 id="docs-title">Documentation</h2>
+        <p>
+          OpenAPI spec, language SDKs, and migration guides for ledgers you already run.
+          <a href="#">Browse API reference →</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© Northline (example). Aimlake Design Intelligence demo — not a real product.</p>
+    </footer>
+  </body>
+</html>

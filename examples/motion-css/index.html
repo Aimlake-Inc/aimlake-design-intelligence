@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motion patterns — CSS reference</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Motion patterns</h1>
+      <p class="lede">Functional CSS motion with reduced-motion fallbacks.</p>
+      <label class="rm-toggle">
+        <input type="checkbox" id="rm-preview" />
+        <span>Reduced motion preview (adds <code>.rm-preview</code> to document)</span>
+      </label>
+    </header>
+
+    <main class="grid">
+      <section class="card" aria-labelledby="btn-title">
+        <h2 id="btn-title">Button feedback</h2>
+        <p class="hint">150–220ms · transform + opacity · active scale</p>
+        <button type="button" class="demo-btn">Save changes</button>
+      </section>
+
+      <section class="card" aria-labelledby="switch-title">
+        <h2 id="switch-title">Toggle</h2>
+        <p class="hint">Thumb translate with state color</p>
+        <label class="switch">
+          <input type="checkbox" checked />
+          <span class="switch__track" aria-hidden="true"></span>
+          <span class="switch__label">Email alerts</span>
+        </label>
+      </section>
+
+      <section class="card" aria-labelledby="form-title">
+        <h2 id="form-title">Validation</h2>
+        <p class="hint">Enter anything other than <code>design</code> to see error motion</p>
+        <form class="demo-form" id="demo-form" novalidate>
+          <label class="field">
+            <span>Project codename</span>
+            <input name="codename" type="text" required autocomplete="off" />
+          </label>
+          <p class="field-error" id="field-error" role="alert" hidden>Code name must include “design”.</p>
+          <button type="submit" class="demo-btn demo-btn--secondary">Validate</button>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="load-title">
+        <h2 id="load-title">Loading skeleton</h2>
+        <p class="hint">Opacity pulse; disabled under reduced motion</p>
+        <div class="skeleton-block" aria-busy="true" aria-label="Loading content placeholder">
+          <h3 class="skeleton skeleton--title"></h3>
+          <p class="skeleton skeleton--line"></p>
+          <p class="skeleton skeleton--line skeleton--short"></p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module">
+      const rm = document.getElementById("rm-preview");
+      rm.addEventListener("change", () => {
+        document.documentElement.classList.toggle("rm-preview", rm.checked);
+      });
+
+      const form = document.getElementById("demo-form");
+      const input = form.querySelector("input");
+      const err = document.getElementById("field-error");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const ok = input.value.toLowerCase().includes("design");
+        input.classList.toggle("is-invalid", !ok);
+        input.setAttribute("aria-invalid", String(!ok));
+        err.hidden = ok;
+      });
+    </script>
+  </body>
+</html>

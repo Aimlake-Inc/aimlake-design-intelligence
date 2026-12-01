@@ -6,7 +6,7 @@ Use this when you cannot install a Cursor plugin or vendor skills via package ma
 
 ```
 your-project/
-├── .design-intelligence/   # git submodule → github.com/Aimlake-Inc/design-intelligence
+├── .design-intelligence/   # git submodule → github.com/Aimlake-Inc/aimlake-design-intelligence
 └── AGENTS.md               # optional: tell agents to load design-intelligence skill
 ```
 

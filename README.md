@@ -8,7 +8,7 @@ Exceptional design. Intelligent motion. Accessible experiences. Production-grade
 
 Aimlake Design Intelligence is an open-source design and frontend engineering system for AI coding agents. It provides context-aware design decisions, anti-generic UI standards, motion engineering, accessibility, performance, and specialized skills for marketing sites, SaaS products, dashboards, e-commerce, and mobile UI.
 
-- **Repository:** [github.com/Aimlake-Inc/design-intelligence](https://github.com/Aimlake-Inc/design-intelligence)
+- **Repository:** [github.com/Aimlake-Inc/aimlake-design-intelligence](https://github.com/Aimlake-Inc/aimlake-design-intelligence)
 - **Developer site:** [developer.aimlake.com](https://developer.aimlake.com)
 - **License:** MIT
 - **Maintainer:** Aimlake
@@ -23,6 +23,7 @@ Aimlake Design Intelligence is an open-source design and frontend engineering sy
 | `commands/` | `/design-intake` and `/design-audit` chat commands |
 | `references/` | Decision framework, anti-generic standards, motion matrix |
 | `design-tokens/` | Starter semantic tokens |
+| `examples/` | Landing, dashboard, and motion CSS reference demos |
 | `scripts/validate.mjs` | Plugin manifest and skill frontmatter validation |
 
 ## Quick start (Cursor)
@@ -40,7 +41,7 @@ Or run `/add-plugin design-intelligence` when the plugin ID is live.
 Copy skills and rules into your repository:
 
 ```bash
-git submodule add https://github.com/Aimlake-Inc/design-intelligence.git .design-intelligence
+git submodule add https://github.com/Aimlake-Inc/aimlake-design-intelligence.git .design-intelligence
 # Symlink or copy skills/rules into .cursor/skills and .cursor/rules per docs/installation/manual.md
 ```
 
@@ -87,6 +88,7 @@ Entry skill: [skills/design-intelligence/SKILL.md](skills/design-intelligence/SK
 ```bash
 cd "Aimlake Design Intelligence"
 node scripts/validate.mjs
+npm run examples   # preview examples/ at http://localhost:4173
 ```
 
 CI runs the same validator on pull requests.
