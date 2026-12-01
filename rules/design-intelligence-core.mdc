@@ -1,0 +1,16 @@
+---
+description: Core Aimlake Design Intelligence — run context intake and anti-generic review before UI work
+alwaysApply: true
+---
+
+# Aimlake Design Intelligence (core)
+
+When creating or significantly changing user interfaces:
+
+1. **Intake** — Infer or ask for product category, audience, brand, stack, devices, a11y target, and performance budget. See `references/decision-framework.md`.
+2. **Classify** — Label the experience (e.g. Enterprise SaaS, e-commerce, developer platform). Select patterns for that class, not generic "AI SaaS" templates.
+3. **Anti-generic** — Scan for clichés in `references/anti-generic-standards.md` before finalizing layout and visual design.
+4. **Specialize** — Load the matching skill under `skills/` (landing page, dashboard, motion, a11y, etc.) instead of improvising from defaults.
+5. **Validate** — Confirm hierarchy, responsive behavior, contrast, motion purpose, and performance impact before marking work complete.
+
+Exceptional design, intelligent motion, accessible experiences, production-grade engineering.

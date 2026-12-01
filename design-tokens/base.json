@@ -1,0 +1,46 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "color": {
+    "background": { "value": "#0f1419" },
+    "surface": { "value": "#1a222c" },
+    "surface-raised": { "value": "#242d3a" },
+    "border": { "value": "#2e3a4a" },
+    "text": { "value": "#f4f7fb" },
+    "text-muted": { "value": "#9aa8b8" },
+    "accent": { "value": "#5eead4" },
+    "accent-contrast": { "value": "#0f1419" },
+    "danger": { "value": "#f87171" },
+    "success": { "value": "#4ade80" },
+    "warning": { "value": "#fbbf24" }
+  },
+  "space": {
+    "0": { "value": "0" },
+    "1": { "value": "4px" },
+    "2": { "value": "8px" },
+    "3": { "value": "12px" },
+    "4": { "value": "16px" },
+    "5": { "value": "24px" },
+    "6": { "value": "32px" },
+    "7": { "value": "48px" },
+    "8": { "value": "64px" }
+  },
+  "radius": {
+    "sm": { "value": "6px" },
+    "md": { "value": "10px" },
+    "lg": { "value": "16px" }
+  },
+  "font": {
+    "family-sans": { "value": "system-ui, -apple-system, 'Segoe UI', sans-serif" },
+    "family-mono": { "value": "ui-monospace, 'SF Mono', Menlo, monospace" },
+    "size-body": { "value": "16px" },
+    "size-label": { "value": "14px" },
+    "size-heading": { "value": "24px" },
+    "size-display": { "value": "40px" }
+  },
+  "motion": {
+    "duration-fast": { "value": "150ms" },
+    "duration-ui": { "value": "220ms" },
+    "duration-emphasis": { "value": "400ms" },
+    "ease-standard": { "value": "cubic-bezier(0.2, 0, 0, 1)" }
+  }
+}

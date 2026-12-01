@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aimlake Design Intelligence">
+  <rect width="128" height="128" rx="28" fill="#0f1419"/>
+  <path fill="#5eead4" d="M32 88V40h12v20l22-20h15L58 62l26 26H68L46 66v22H32z"/>
+  <circle cx="96" cy="44" r="8" fill="#38bdf8" opacity="0.9"/>
+</svg>

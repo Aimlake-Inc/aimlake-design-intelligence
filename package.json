@@ -1,0 +1,16 @@
+{
+  "name": "@aimlake/design-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design intelligence for AI-powered software engineering",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node tests/skill-count.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aimlake-Inc/design-intelligence.git"
+  }
+}

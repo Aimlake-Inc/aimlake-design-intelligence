@@ -1,0 +1,35 @@
+{
+  "name": "design-intelligence",
+  "displayName": "Aimlake Design Intelligence",
+  "version": "1.0.0",
+  "description": "Production design intelligence for AI coding agents: context-aware UI decisions, anti-generic standards, motion engineering, accessibility, performance, and conversion-aware frontend engineering.",
+  "author": {
+    "name": "Aimlake",
+    "url": "https://developer.aimlake.com"
+  },
+  "license": "MIT",
+  "homepage": "https://developer.aimlake.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aimlake-Inc/design-intelligence"
+  },
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "frontend",
+    "motion",
+    "accessibility",
+    "design-system",
+    "landing-page",
+    "saas",
+    "dashboard",
+    "animation",
+    "conversion"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "agents": "./agents/",
+  "commands": "./commands/"
+}

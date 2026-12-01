@@ -1,0 +1,17 @@
+{
+  "name": "aimlake-design-intelligence",
+  "metadata": {
+    "description": "Design intelligence for AI-powered software engineering."
+  },
+  "owner": {
+    "name": "Aimlake-Inc",
+    "url": "https://github.com/Aimlake-Inc"
+  },
+  "plugins": [
+    {
+      "name": "design-intelligence",
+      "source": "./",
+      "description": "Context-aware design, motion, accessibility, and frontend performance intelligence for coding agents."
+    }
+  ]
+}

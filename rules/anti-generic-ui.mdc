@@ -1,0 +1,17 @@
+---
+description: Block common AI-generic UI patterns unless they serve a documented product goal
+globs: "**/*.{tsx,jsx,vue,svelte,css,scss,html}"
+alwaysApply: false
+---
+
+# Anti-generic UI
+
+Before adding rounded cards, gradients, glass effects, glow, or section-level animation:
+
+- State which user or business goal the treatment supports (if none, do not add it).
+- Prefer typography, spacing, and layout for hierarchy over decorative containers.
+- Limit border-radius tiers: interactive controls, cards, modals — not every `div`.
+- Use semantic color roles from a token set; avoid default purple/blue SaaS palettes without brand rationale.
+- Dashboards: prioritize scanability; avoid hero sections and marketing gradients on data views.
+
+Full checklist: `references/anti-generic-standards.md`.
