@@ -9,7 +9,7 @@ Exceptional design. Intelligent motion. Accessible experiences. Production-grade
 Aimlake Design Intelligence is an open-source design and frontend engineering system for AI coding agents. It provides context-aware design decisions, anti-generic UI standards, motion engineering, accessibility, performance, and specialized skills for marketing sites, SaaS products, dashboards, e-commerce, and mobile UI.
 
 - **Repository:** [github.com/Aimlake-Inc/aimlake-design-intelligence](https://github.com/Aimlake-Inc/aimlake-design-intelligence)
-- **Developer site:** [developer.aimlake.com](https://developer.aimlake.com)
+- **Developer site:** [developer.aimlake.com/design-intelligence](https://developer.aimlake.com/design-intelligence/)
 - **License:** MIT
 - **Maintainer:** Aimlake
 
